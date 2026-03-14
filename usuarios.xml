@@ -1,0 +1,26 @@
+<usuarios xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="usuarios.xsd">
+  <usuario id="U001">
+    <nombreCompleto>Carlos Fernandez Soto</nombreCompleto>
+    <email>carlos.fernandez@gmail.com</email>
+    <telefono>612987654</telefono>
+    <codigoPostal>41010</codigoPostal>
+    <nombreUsuario>carlos_fs</nombreUsuario>
+    <contrasena>Carlos2026!</contrasena>
+  </usuario>
+  <usuario id="U002">
+    <nombreCompleto>María Sanchez López</nombreCompleto>
+    <email>maria.sanchez@yahoo.com</email>
+    <telefono>722334455</telefono>
+    <codigoPostal>28045</codigoPostal>
+    <nombreUsuario>maria_sl</nombreUsuario>
+    <contrasena>Maria#123A</contrasena>
+  </usuario>
+  <usuario id="U003">
+    <nombreCompleto>Javier Ruiz Molina</nombreCompleto>
+    <email>javier.ruiz@empresa.es</email>
+    <telefono>955778899</telefono>
+    <codigoPostal>11012</codigoPostal>
+    <nombreUsuario>javier_rm</nombreUsuario>
+    <contrasena>Javier!567B</contrasena>
+  </usuario>
+</usuarios>
